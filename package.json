@@ -1,0 +1,25 @@
+{
+  "name": "meeting-actions-cli",
+  "version": "1.0.0",
+  "description": "Turn a raw meeting transcript or notes dump into a clean action items list - no more pasting notes into ChatGPT by hand.",
+  "main": "bin/cli.js",
+  "bin": {
+    "meeting-actions": "bin/cli.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "test": "node bin/cli.js examples/sample-transcript.txt"
+  },
+  "keywords": [
+    "meeting-notes",
+    "action-items",
+    "cli",
+    "productivity",
+    "ai"
+  ],
+  "author": "Uzair Saeed",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

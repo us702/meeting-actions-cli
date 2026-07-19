@@ -1,0 +1,17 @@
+Weekly sync - product & eng
+
+Sarah kicked off by recapping last sprint. Conversion on the onboarding flow is up 4%.
+
+James will fix the flaky checkout test by Friday. He also needs to update the CI config once that's done.
+
+We agreed the pricing page copy is confusing. Priya should rewrite the pricing page copy by next Tuesday.
+
+Discussion about the API rate limits went long. No decision reached, revisit next week.
+
+Action item: Tom to follow up on the vendor contract renewal by end of week.
+
+Random aside about the office coffee machine being broken again.
+
+Maria will draft the Q3 roadmap doc and share it with the team by 2026-08-01.
+
+Everyone agreed the meeting could have been an email.
